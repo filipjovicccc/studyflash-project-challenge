@@ -1,5 +1,5 @@
-import { streamText, UIMessage, convertToModelMessages, tool } from "ai";
 import { google } from "@ai-sdk/google";
+import { convertToModelMessages, streamText, tool, UIMessage } from "ai";
 import { z } from "zod";
 
 export async function POST(req: Request) {

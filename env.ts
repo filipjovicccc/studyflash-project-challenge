@@ -1,0 +1,1 @@
+export const GOOGLE_GENERATIVE_AI_API_KEY = "AIzaSyClT86-TkwEPEMsKQF4mZgsEtBCC9Kv1bg";
